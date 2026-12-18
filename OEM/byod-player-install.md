@@ -1,7 +1,7 @@
 # XOGO Player for Windows OEM Package Installation for BYOD Customers
 
 1. Create a folder on your root drive (C:) named XOGO.
-2. Download the latest [XOGO Player OEM package](https://xogoarchive.blob.core.windows.net/player-oem-packages/XOGO.Signage.UWP_2.0.42.0_x86_x64_ARM_bundle.appxupload_Windows10_PreinstallKit.zip) to the Downloads folder on your computer.
+2. Contact XOGO support to get the latest XOGO Player OEM package, and save it to the Downloads folder on your computer.
 3. Extract the zip file, open it, and then copy its contents over to the C:/XOGO folder that you created.
 ![image](https://user-images.githubusercontent.com/43625896/156653082-3c76e690-c768-4d7c-8e0f-d5b05e70953e.png)
 5. Type CMD in the Windows search bar to open Command Prompt. Click the "Run as Administrator" option that shows up on the right side. 
